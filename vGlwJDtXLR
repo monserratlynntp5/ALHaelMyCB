@@ -1,0 +1,24 @@
+```python
+import random
+
+def roll_dice():
+    return random.randint(1, 6)
+
+def calculate_sum(a, b):
+    return a + b
+
+dice1 = roll_dice()
+dice2 = roll_dice()
+
+print(f"Dice 1: {dice1}")
+print(f"Dice 2: {dice2}")
+
+total = calculate_sum(dice1, dice2)
+
+print(f"Total: {total}")
+
+if total == 7:
+    print("You win!")
+else:
+    print("Try again!")
+```
